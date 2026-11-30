@@ -1,46 +1,34 @@
 {
+ "BBL": [
+  "trap"
+ ],
  "EGCO": [
   "bear"
- ],
- "ADVANC": [
-  "bear",
-  "exit"
  ],
  "SPALI": [
   "trap"
  ],
- "CENTEL": [
-  "bear"
- ],
  "KTC": [
-  "bear"
- ],
- "BBL": [
-  "exit",
-  "trap"
- ],
- "LH": [
-  "trap"
- ],
- "CPAXT": [
-  "trap"
- ],
- "CRC": [
   "bear"
  ],
  "PTTGC": [
   "bear"
  ],
- "TU": [
+ "CRC": [
+  "bear"
+ ],
+ "CPAXT": [
+  "runup",
+  "trap"
+ ],
+ "ADVANC": [
+  "bear",
   "exit"
  ],
- "TISCO": [
-  "exit"
+ "CENTEL": [
+  "bear"
  ],
- "EA": [
-  "exit"
- ],
- "CPF": [
-  "exit"
+ "LH": [
+  "trap"
  ]
 }
