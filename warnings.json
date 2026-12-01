@@ -1,20 +1,23 @@
 {
- "BBL": [
-  "trap"
- ],
  "EGCO": [
   "bear"
  ],
  "SPALI": [
   "trap"
  ],
+ "BBL": [
+  "trap"
+ ],
  "KTC": [
   "bear"
  ],
- "PTTGC": [
+ "CRC": [
   "bear"
  ],
- "CRC": [
+ "CENTEL": [
+  "bear"
+ ],
+ "PTTGC": [
   "bear"
  ],
  "CPAXT": [
@@ -25,10 +28,7 @@
   "bear",
   "exit"
  ],
- "CENTEL": [
-  "bear"
- ],
- "LH": [
-  "trap"
+ "CPF": [
+  "exit"
  ]
 }
