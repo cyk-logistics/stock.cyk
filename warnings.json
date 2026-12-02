@@ -2,19 +2,21 @@
  "EGCO": [
   "bear"
  ],
- "SPALI": [
+ "BBL": [
+  "exit",
   "trap"
  ],
- "BBL": [
+ "SPALI": [
   "trap"
  ],
  "KTC": [
   "bear"
  ],
- "CRC": [
-  "bear"
+ "ADVANC": [
+  "bear",
+  "exit"
  ],
- "CENTEL": [
+ "CRC": [
   "bear"
  ],
  "PTTGC": [
@@ -24,11 +26,22 @@
   "runup",
   "trap"
  ],
- "ADVANC": [
-  "bear",
+ "CENTEL": [
+  "bear"
+ ],
+ "LH": [
+  "trap"
+ ],
+ "TISCO": [
+  "exit"
+ ],
+ "EA": [
   "exit"
  ],
  "CPF": [
+  "exit"
+ ],
+ "KCE": [
   "exit"
  ]
 }
