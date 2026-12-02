@@ -2,11 +2,11 @@
  "EGCO": [
   "bear"
  ],
- "BBL": [
-  "exit",
+ "SPALI": [
   "trap"
  ],
- "SPALI": [
+ "BBL": [
+  "exit",
   "trap"
  ],
  "KTC": [
@@ -19,6 +19,9 @@
  "CRC": [
   "bear"
  ],
+ "LH": [
+  "trap"
+ ],
  "PTTGC": [
   "bear"
  ],
@@ -28,9 +31,6 @@
  ],
  "CENTEL": [
   "bear"
- ],
- "LH": [
-  "trap"
  ],
  "TISCO": [
   "exit"
@@ -42,6 +42,9 @@
   "exit"
  ],
  "KCE": [
+  "exit"
+ ],
+ "TOP": [
   "exit"
  ]
 }
