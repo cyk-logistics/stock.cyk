@@ -1,23 +1,23 @@
 {
- "BBL": [
-  "exit",
-  "trap"
- ],
  "EGCO": [
   "bear"
  ],
- "CRC": [
-  "bear"
- ],
- "SPALI": [
+ "BBL": [
+  "exit",
   "trap"
  ],
  "KTC": [
   "bear"
  ],
+ "SPALI": [
+  "trap"
+ ],
  "ADVANC": [
   "bear",
   "exit"
+ ],
+ "CRC": [
+  "bear"
  ],
  "PTTGC": [
   "bear"
@@ -38,13 +38,7 @@
  "CPF": [
   "exit"
  ],
- "KCE": [
-  "exit"
- ],
  "PTTEP": [
-  "exit"
- ],
- "DELTA": [
   "exit"
  ]
 }
