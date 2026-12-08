@@ -1,23 +1,18 @@
 {
  "BBL": [
-  "exit",
   "trap"
  ],
  "EGCO": [
   "bear"
  ],
- "CRC": [
+ "KTC": [
   "bear"
  ],
  "SPALI": [
   "trap"
  ],
- "KTC": [
+ "CPALL": [
   "bear"
- ],
- "ADVANC": [
-  "bear",
-  "exit"
  ],
  "PTTGC": [
   "bear"
@@ -31,6 +26,9 @@
  ],
  "LH": [
   "trap"
+ ],
+ "ADVANC": [
+  "exit"
  ],
  "EA": [
   "exit"
