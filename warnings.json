@@ -1,5 +1,6 @@
 {
  "BBL": [
+  "exit",
   "trap"
  ],
  "EGCO": [
@@ -14,11 +15,7 @@
  "CPALL": [
   "bear"
  ],
- "PTTGC": [
-  "bear"
- ],
  "CPAXT": [
-  "runup",
   "trap"
  ],
  "CENTEL": [
@@ -37,6 +34,9 @@
   "exit"
  ],
  "KCE": [
+  "exit"
+ ],
+ "TOP": [
   "exit"
  ],
  "PTTEP": [
