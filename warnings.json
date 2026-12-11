@@ -1,12 +1,11 @@
 {
- "BBL": [
-  "exit",
-  "trap"
- ],
  "EGCO": [
   "bear"
  ],
  "KTC": [
+  "bear"
+ ],
+ "CENTEL": [
   "bear"
  ],
  "SPALI": [
@@ -15,14 +14,18 @@
  "CPALL": [
   "bear"
  ],
+ "BBL": [
+  "exit",
+  "trap"
+ ],
  "CPAXT": [
   "trap"
  ],
- "CENTEL": [
-  "bear"
- ],
  "LH": [
   "trap"
+ ],
+ "TISCO": [
+  "exit"
  ],
  "ADVANC": [
   "exit"
@@ -43,6 +46,12 @@
   "exit"
  ],
  "DELTA": [
+  "exit"
+ ],
+ "KTB": [
+  "exit"
+ ],
+ "IVL": [
   "exit"
  ]
 }
