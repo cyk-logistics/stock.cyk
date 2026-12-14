@@ -1,4 +1,8 @@
 {
+ "BBL": [
+  "exit",
+  "trap"
+ ],
  "EGCO": [
   "bear"
  ],
@@ -14,10 +18,6 @@
  "CPALL": [
   "bear"
  ],
- "BBL": [
-  "exit",
-  "trap"
- ],
  "CPAXT": [
   "trap"
  ],
@@ -27,13 +27,7 @@
  "TISCO": [
   "exit"
  ],
- "ADVANC": [
-  "exit"
- ],
  "EA": [
-  "exit"
- ],
- "CPF": [
   "exit"
  ],
  "KCE": [
@@ -46,12 +40,6 @@
   "exit"
  ],
  "DELTA": [
-  "exit"
- ],
- "KTB": [
-  "exit"
- ],
- "IVL": [
   "exit"
  ]
 }
