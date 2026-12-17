@@ -1,18 +1,9 @@
 {
- "EGCO": [
-  "bear"
- ],
  "KTC": [
-  "bear"
- ],
- "CENTEL": [
   "bear"
  ],
  "SPALI": [
   "trap"
- ],
- "CPALL": [
-  "bear"
  ],
  "BBL": [
   "exit",
@@ -27,13 +18,13 @@
  "TISCO": [
   "exit"
  ],
+ "ADVANC": [
+  "exit"
+ ],
  "EA": [
   "exit"
  ],
  "CPF": [
-  "exit"
- ],
- "KCE": [
   "exit"
  ],
  "TOP": [
