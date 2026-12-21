@@ -2,9 +2,6 @@
  "KTC": [
   "bear"
  ],
- "KCE": [
-  "runup"
- ],
  "SPALI": [
   "trap"
  ],
@@ -18,6 +15,9 @@
  "LH": [
   "trap"
  ],
+ "ADVANC": [
+  "exit"
+ ],
  "EA": [
   "exit"
  ],
@@ -28,6 +28,12 @@
   "exit"
  ],
  "PTTEP": [
+  "exit"
+ ],
+ "DELTA": [
+  "exit"
+ ],
+ "KTB": [
   "exit"
  ]
 }
