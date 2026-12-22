@@ -1,22 +1,21 @@
 {
+ "BBL": [
+  "trap"
+ ],
  "KTC": [
   "bear"
  ],
  "SPALI": [
   "trap"
  ],
- "BBL": [
-  "exit",
-  "trap"
- ],
  "CPAXT": [
   "trap"
  ],
+ "OSP": [
+  "bear"
+ ],
  "LH": [
   "trap"
- ],
- "ADVANC": [
-  "exit"
  ],
  "EA": [
   "exit"
@@ -31,9 +30,6 @@
   "exit"
  ],
  "DELTA": [
-  "exit"
- ],
- "KTB": [
   "exit"
  ]
 }
