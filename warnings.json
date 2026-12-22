@@ -1,18 +1,19 @@
 {
- "BBL": [
-  "trap"
- ],
  "KTC": [
   "bear"
+ ],
+ "KCE": [
+  "runup"
  ],
  "SPALI": [
   "trap"
  ],
- "CPAXT": [
+ "BBL": [
+  "exit",
   "trap"
  ],
- "OSP": [
-  "bear"
+ "CPAXT": [
+  "trap"
  ],
  "LH": [
   "trap"
@@ -27,9 +28,6 @@
   "exit"
  ],
  "PTTEP": [
-  "exit"
- ],
- "DELTA": [
   "exit"
  ]
 }
