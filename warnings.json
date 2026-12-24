@@ -1,12 +1,9 @@
 {
- "KTC": [
-  "bear"
- ],
- "KCE": [
-  "runup"
- ],
  "BBL": [
   "trap"
+ ],
+ "KTC": [
+  "bear"
  ],
  "SPALI": [
   "trap"
@@ -20,8 +17,8 @@
  "LH": [
   "trap"
  ],
- "BEM": [
-  "bear"
+ "EA": [
+  "exit"
  ],
  "CPF": [
   "exit"
@@ -30,6 +27,9 @@
   "exit"
  ],
  "PTTEP": [
+  "exit"
+ ],
+ "DELTA": [
   "exit"
  ]
 }
