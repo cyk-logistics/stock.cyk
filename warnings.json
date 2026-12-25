@@ -2,19 +2,19 @@
  "KTC": [
   "bear"
  ],
+ "KCE": [
+  "runup"
+ ],
  "BBL": [
   "trap"
  ],
  "SPALI": [
   "trap"
  ],
- "OSP": [
-  "bear"
- ],
  "CPAXT": [
   "trap"
  ],
- "MINT": [
+ "OSP": [
   "bear"
  ],
  "LH": [
@@ -23,9 +23,6 @@
  "BEM": [
   "bear"
  ],
- "KCE": [
-  "runup"
- ],
  "CPF": [
   "exit"
  ],
@@ -33,9 +30,6 @@
   "exit"
  ],
  "PTTEP": [
-  "exit"
- ],
- "IVL": [
   "exit"
  ]
 }
