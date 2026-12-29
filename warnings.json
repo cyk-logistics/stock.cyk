@@ -1,24 +1,24 @@
 {
- "KTC": [
-  "bear"
- ],
- "BBL": [
+ "SPALI": [
   "trap"
  ],
- "SPALI": [
+ "BBL": [
   "trap"
  ],
  "OSP": [
   "bear"
  ],
+ "LH": [
+  "trap"
+ ],
+ "EA": [
+  "runup"
+ ],
  "CPAXT": [
   "trap"
  ],
- "MINT": [
+ "KTC": [
   "bear"
- ],
- "LH": [
-  "trap"
  ],
  "BEM": [
   "bear"
@@ -26,19 +26,7 @@
  "KCE": [
   "runup"
  ],
- "CPF": [
-  "exit"
- ],
  "TOP": [
-  "exit"
- ],
- "PTTEP": [
-  "exit"
- ],
- "IVL": [
-  "exit"
- ],
- "IRPC": [
   "exit"
  ]
 }
