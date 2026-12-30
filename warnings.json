@@ -2,11 +2,11 @@
  "SPALI": [
   "trap"
  ],
- "KTC": [
-  "bear"
- ],
  "BBL": [
   "trap"
+ ],
+ "EA": [
+  "runup"
  ],
  "OSP": [
   "bear"
@@ -14,14 +14,14 @@
  "LH": [
   "trap"
  ],
- "EA": [
-  "runup"
+ "CPAXT": [
+  "trap"
+ ],
+ "KTC": [
+  "bear"
  ],
  "BEM": [
   "bear"
- ],
- "CPAXT": [
-  "trap"
  ],
  "KCE": [
   "runup"
